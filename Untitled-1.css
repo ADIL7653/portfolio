@@ -1,0 +1,64 @@
+/* Общий стиль */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #eef2f7;
+  color: #333;
+}
+
+/* Шапка */
+header {
+  background: linear-gradient(135deg, #4a90e2, #182848);
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+header h1 {
+  margin: 0 0 15px;
+}
+
+nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Секции */
+main {
+  padding: 20px;
+}
+
+section {
+  background: white;
+  margin-bottom: 25px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #182848;
+}
+
+/* Подвал */
+footer {
+  background: #182848;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+.profile-photo {
+  display: block;
+  max-width: 250px;
+  border-radius: 15px;
+  margin: 15px auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
